@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Instagram - Carrossel Fusion 3",
+  "description": "An application where you can upload the images from an Instagram carousel and it will return a single, horizontally stitched image of all the cards.",
+  "requestFramePermissions": []
+}
